@@ -1,6 +1,10 @@
-# Getting Started with Create React App
+# how to remake
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+npx create-react-app ./
+npm i --legacy-peer-deps 
+
+
+
 
 ## Available Scripts
 
